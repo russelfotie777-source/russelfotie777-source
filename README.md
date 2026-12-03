@@ -56,13 +56,14 @@
 
 ## 🏅 Certifications :
 
-📜 **JavaScript Essentials 1** : Cisco Networking Academy et JS Institute (juillet 2025)<br>
-🐍 **Python Developer** : Sololearn (2025)<br>
-🗄️ **SQL Intermediate** : Sololearn (2025)<br>
-⚡ **JavaScript Intermediate** : Sololearn (2025)
+Les certifications que j'ai obtenues pour valider mes bases, en plus de mes projets en production :
 
-![Cisco](https://img.shields.io/badge/Cisco_Networking_Academy-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Sololearn](https://img.shields.io/badge/Sololearn-149EF2?style=for-the-badge&logo=sololearn&logoColor=white)
+| Certification | Délivrée par | Obtenue en | Compétence |
+| :-- | :-- | :-: | :-- |
+| 📜 **JavaScript Essentials 1** | ![Cisco Networking Academy](https://img.shields.io/badge/Cisco_Networking_Academy-1BA0D7?style=flat-square&logo=cisco&logoColor=white) | Juillet 2025 | JavaScript |
+| ⚡ **JavaScript Intermediate** | ![Sololearn](https://img.shields.io/badge/Sololearn-149EF2?style=flat-square&logo=sololearn&logoColor=white) | Janvier 2025 | JavaScript |
+| 🗄️ **SQL Intermediate** | ![Sololearn](https://img.shields.io/badge/Sololearn-149EF2?style=flat-square&logo=sololearn&logoColor=white) | Janvier 2025 | SQL |
+| 🐍 **Python Developer** | ![Sololearn](https://img.shields.io/badge/Sololearn-149EF2?style=flat-square&logo=sololearn&logoColor=white) | Janvier 2025 | Python |
 
 ## 📊 Statistiques GitHub :
 
