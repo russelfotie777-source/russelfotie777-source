@@ -54,6 +54,16 @@
 🖼️ **[Galerie de l'Université de Douala](https://universitedoualagalerie.com)** : site public et back-office des œuvres, artistes et prix<br>
 🎓 **[Avadel](https://github.com/russelfotie777-source/avadel)** : certification de diplômes sur une chaîne de hachage, vérifiable par QR code
 
+## 🏅 Certifications :
+
+📜 **JavaScript Essentials 1** : Cisco Networking Academy et JS Institute (juillet 2025)<br>
+🐍 **Python Developer** : Sololearn (2025)<br>
+🗄️ **SQL Intermediate** : Sololearn (2025)<br>
+⚡ **JavaScript Intermediate** : Sololearn (2025)
+
+![Cisco](https://img.shields.io/badge/Cisco_Networking_Academy-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Sololearn](https://img.shields.io/badge/Sololearn-149EF2?style=for-the-badge&logo=sololearn&logoColor=white)
+
 ## 📊 Statistiques GitHub :
 
 [![Statistiques de contributions](https://streak-stats.demolab.com/?user=russelfotie777-source&theme=tokyonight&locale=fr&hide_border=true)](https://github.com/russelfotie777-source)
